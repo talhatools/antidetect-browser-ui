@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntiDetect Browser</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <img src="https://via.placeholder.com/50" alt="Logo">
+                <h2>AntiDetect</h2>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><i class="fas fa-browser"></i> Browsers</li>
+                <li><i class="fas fa-user"></i> Profiles</li>
+                <li><i class="fas fa-cog"></i> Settings</li>
+                <li><i class="fas fa-chart-line"></i> Statistics</li>
+                <li><i class="fas fa-question-circle"></i> Help</li>
+            </ul>
+            <div class="user-info">
+                <img src="https://via.placeholder.com/40" alt="User">
+                <div>
+                    <h3>User Name</h3>
+                    <p>Free Plan</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="top-bar">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search browsers...">
+                </div>
+                <div class="actions">
+                    <button class="btn create-btn"><i class="fas fa-plus"></i> Create Browser</button>
+                    <button class="btn import-btn"><i class="fas fa-file-import"></i> Import</button>
+                    <div class="filter">
+                        <i class="fas fa-filter"></i>
+                        <span>Filter</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="browser-list">
+                <h2>My Browsers</h2>
+                <div class="browsers">
+                    <!-- Browser Cards -->
+                    <div class="browser-card">
+                        <div class="card-top">
+                            <div class="browser-info">
+                                <img src="https://via.placeholder.com/30" alt="Chrome">
+                                <div>
+                                    <h3>Browser 1</h3>
+                                    <p>Chrome 115</p>
+                                </div>
+                            </div>
+                            <div class="browser-actions">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="proxy">
+                                <i class="fas fa-globe"></i>
+                                <span>US Proxy</span>
+                            </div>
+                            <div class="fingerprint">
+                                <i class="fas fa-fingerprint"></i>
+                                <span>Windows 10</span>
+                            </div>
+                            <div class="user-agent">
+                                <i class="fas fa-user-secret"></i>
+                                <span>Chrome 115.0.5790.171</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <button class="launch-btn">Launch</button>
+                            <div class="last-used">Last used: 2 hours ago</div>
+                        </div>
+                    </div>
+
+                    <div class="browser-card">
+                        <div class="card-top">
+                            <div class="browser-info">
+                                <img src="https://via.placeholder.com/30" alt="Firefox">
+                                <div>
+                                    <h3>Browser 2</h3>
+                                    <p>Firefox 117</p>
+                                </div>
+                            </div>
+                            <div class="browser-actions">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <div class="proxy">
+                                <i class="fas fa-globe"></i>
+                                <span>UK Proxy</span>
+                            </div>
+                            <div class="fingerprint">
+                                <i class="fas fa-fingerprint"></i>
+                                <span>macOS Monterey</span>
+                            </div>
+                            <div class="user-agent">
+                                <i class="fas fa-user-secret"></i>
+                                <span>Firefox 117.0.1</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <button class="launch-btn">Launch</button>
+                            <div class="last-used">Last used: 5 days ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Create Browser Modal -->
+        <div class="modal" id="createBrowserModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Create New Browser</h2>
+                    <span class="close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label>Browser Name</label>
+                        <input type="text" placeholder="Enter browser name">
+                    </div>
+                    <div class="form-group">
+                        <label>Browser Type</label>
+                        <select>
+                            <option>Chrome</option>
+                            <option>Firefox</option>
+                            <option>Safari</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Operating System</label>
+                        <select>
+                            <option>Windows 10</option>
+                            <option>macOS Monterey</option>
+                            <option>Linux Ubuntu</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Proxy</label>
+                        <select>
+                            <option>No Proxy</option>
+                            <option>US Proxy</option>
+                            <option>UK Proxy</option>
+                            <option>Custom...</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>User Agent</label>
+                        <input type="text" placeholder="Custom user agent (optional)">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn cancel-btn">Cancel</button>
+                    <button class="btn create-btn">Create Browser</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
